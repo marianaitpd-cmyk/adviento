@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2b1730">
+<title>Adviento financiero · @marianaipd</title>
+<meta name="description" content="24 regalos para tu futura yo. Se abre uno cada día, del 1 al 24 de diciembre.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Adviento financiero · @marianaipd">
+<meta property="og:description" content="24 regalos para tu futura yo. Se abre uno cada día, del 1 al 24 de diciembre.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233d2540'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='700' text-anchor='middle' fill='%23f6dce8'%3E24%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Borel&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Idea: las 24 casillas son el degradado de portada de la marca partido en 24 pasos
+     (ciruela a rosa). Todo lo demas es papel claro y Poppins. Tema claro por decision de marca. */
+  color-scheme: light;
+  --ciruela:#3d2540;
+  --malva-profundo:#7c4f80;
+  --malva:#9b6b9e;
+  --rosa:#f6dce8;
+  --rosa-claro:#fdf1f6;
+  --pagina:#fdf6fa;
+  --negro:#1c1c1c;
+  --blanco:#ffffff;
+  --gris-malva:#5a4a5c;
+  --linea:#ecd3e0;
+  --display:"Borel","Segoe Script","Brush Script MT",cursive;
+  --body:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+html.lock,html.lock body{overflow:hidden}
+body{margin:0;background:var(--pagina);color:var(--negro);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+button,input,select,textarea{font-family:inherit}
+:focus-visible{outline:3px solid var(--malva);outline-offset:2px}
+p{margin:0}
+[hidden]{display:none !important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Controles del prototipo: a proposito se ven distintos al producto */
+.demo{position:sticky;top:0;z-index:20;background:var(--negro);color:var(--blanco);display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:12px}
+.demo-k{flex:0 0 auto;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:10px;background:var(--blanco);color:var(--negro);padding:3px 7px;border-radius:5px}
+.demo select{flex:1 1 120px;min-width:0;max-width:220px;height:32px;font-size:13px;font-weight:600;padding:0 6px;border-radius:8px;border:1px solid #555;background:#2b2b2b;color:var(--blanco)}
+.demo-b{flex:0 0 32px;height:32px;border-radius:8px;border:1px solid #555;background:#2b2b2b;color:var(--blanco);font-size:18px;line-height:1;cursor:pointer}
+.demo-r{flex:0 0 auto;margin-left:auto;height:32px;font-size:12px;font-weight:600;padding:0 10px;border-radius:8px;border:1px solid #555;background:transparent;color:var(--blanco);cursor:pointer}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 56px;display:flex;flex-direction:column;gap:22px}
+
+.head{padding-top:22px;display:flex;flex-direction:column;gap:4px}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--malva-profundo)}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(33px,9.4vw,58px);line-height:1.5;margin:10px 0 -6px;color:var(--ciruela);text-wrap:balance}
+.sub{color:var(--gris-malva);max-width:46ch}
+
+.btn{font-family:var(--body);font-weight:600;font-size:15px;line-height:1.2;border-radius:999px;padding:13px 20px;border:1px solid transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;text-align:center}
+.btn-p{background:var(--ciruela);color:var(--blanco)}
+.btn-s{background:var(--blanco);color:var(--ciruela);border-color:var(--linea)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+
+.hoy{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:var(--blanco);border:1px solid var(--linea);border-radius:18px;padding:16px}
+.hoy-txt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 220px}
+.kick{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--malva-profundo)}
+.hoy-t{font-weight:600;font-size:17px;color:var(--ciruela);text-wrap:balance}
+.hoy-n{font-size:13px;color:var(--gris-malva)}
+
+.h{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--malva-profundo);margin:0}
+.cal{display:flex;flex-direction:column;gap:14px}
+.cal-head{display:flex;flex-direction:column;gap:2px}
+.semana{font-weight:600;color:var(--ciruela)}
+
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media (min-width:560px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}}
+.door{position:relative;aspect-ratio:1/1;border-radius:16px;border:0;padding:0 0 14px;margin:0;cursor:pointer;background:var(--door);color:var(--ink);display:flex;align-items:center;justify-content:center;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.door .num{font-family:var(--display);font-size:clamp(26px,8.2vw,42px);line-height:1;transform:translateY(.2em)}
+.door .tag{position:absolute;left:4px;right:4px;bottom:8px;text-align:center;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;line-height:1}
+.door .lock{position:absolute;top:8px;right:8px;width:12px;height:12px;opacity:.75}
+.door .check{position:absolute;top:7px;right:7px;width:17px;height:17px;border-radius:50%;background:var(--ciruela);color:var(--blanco);display:grid;place-items:center}
+.door .check svg{width:10px;height:10px}
+.door.is-locked{background:var(--soft);color:var(--gris-malva);box-shadow:inset 0 0 0 1px rgba(124,79,128,.16)}
+.door.is-open{background:var(--blanco);color:var(--malva-profundo);box-shadow:inset 0 0 0 2px var(--edge)}
+.door.is-today{outline:2px solid var(--ciruela);outline-offset:3px}
+.door.is-today:focus-visible{outline:3px solid var(--malva)}
+.door.is-avail.is-today{animation:latir 2.4s ease-in-out infinite}
+.door.is-opening{animation:destapar .43s ease forwards}
+.door.is-no{animation:nel .32s ease}
+@keyframes latir{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+@keyframes destapar{0%{transform:scale(1)}45%{transform:scale(1.1) rotate(-4deg)}100%{transform:scale(.94) rotate(0);background:var(--blanco);color:var(--malva-profundo)}}
+@keyframes nel{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+
+.prog{display:flex;flex-direction:column;gap:8px}
+.prog-bar{position:relative;height:8px;border-radius:999px;background:var(--rosa)}
+.prog-fill{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:var(--malva-profundo);min-width:0}
+.prog-meta{position:absolute;top:-4px;bottom:-4px;left:83.333%;width:2px;background:var(--ciruela);border-radius:2px}
+.prog-txt{font-size:13px;color:var(--gris-malva)}
+.prog-txt strong{color:var(--ciruela)}
+
+.vivo-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:14px 0}
+.vivo-strip[hidden]{display:none}
+.vivo-strip .v-txt{display:flex;flex-direction:column;gap:2px;flex:1 1 220px;min-width:0}
+.vivo-strip .v-t{font-weight:600;color:var(--ciruela)}
+.vivo-strip .v-c{font-size:13px;color:var(--gris-malva)}
+.link{color:var(--malva-profundo);font-weight:600;text-underline-offset:3px}
+
+.lista{display:flex;flex-direction:column;gap:6px}
+.row{display:flex;align-items:center;gap:12px;width:100%;padding:12px 0;border:0;border-bottom:1px solid var(--linea);background:none;text-align:left;cursor:pointer;color:inherit}
+.row-n{flex:0 0 40px;height:40px;border-radius:12px;background:var(--door);color:var(--ink);display:grid;place-items:center;font-family:var(--display);font-size:19px;line-height:1}
+.row-n span{transform:translateY(.2em)}
+.row-b{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}
+.row-t{font-weight:600;color:var(--ciruela)}
+.row-m{font-size:13px;color:var(--gris-malva)}
+.row-go{font-size:20px;color:var(--malva);line-height:1}
+.vacio{font-size:14px;color:var(--gris-malva);padding:6px 0}
+
+.ritual{display:flex;flex-direction:column;gap:12px}
+.acciones{display:flex;gap:10px;flex-wrap:wrap}
+.acciones .btn{flex:1 1 220px}
+.mini{font-size:13px;color:var(--gris-malva)}
+
+.pie{border-top:1px solid var(--linea);padding-top:18px;display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--gris-malva)}
+.firma{font-family:var(--display);font-size:17px;line-height:1.9;color:var(--malva-profundo)}
+
+/* Hoja del regalo */
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(61,37,64,.5)}
+.modal.is-on{display:flex}
+.sheet{background:var(--blanco);width:100%;max-width:560px;max-height:calc(100% - 28px);overflow:auto;overscroll-behavior:contain;border-radius:24px 24px 0 0;padding:20px 20px 28px;display:flex;flex-direction:column;gap:18px;animation:subir .26s ease}
+@media (min-width:640px){.modal{align-items:center}.sheet{border-radius:24px;max-height:calc(100% - 64px)}}
+@keyframes subir{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
+.sheet-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.sheet-meta{display:flex;flex-direction:column;gap:6px;min-width:0}
+.gt{font-size:22px;line-height:1.25;font-weight:700;color:var(--ciruela);margin:0;text-wrap:balance}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-flex;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--rosa-claro);color:var(--malva-profundo)}
+.close{flex:0 0 40px;height:40px;border-radius:50%;border:1px solid var(--linea);background:var(--blanco);color:var(--ciruela);font-size:22px;line-height:1;cursor:pointer}
+.lead{color:var(--gris-malva)}
+.bloque{display:flex;flex-direction:column;gap:12px}
+
+.field{display:flex;flex-direction:column;gap:6px;border:0;padding:0;margin:0;min-width:0}
+.field label,.field legend{font-size:13px;font-weight:600;color:var(--ciruela);padding:0}
+.field legend{margin-bottom:6px}
+.inp{font-size:16px;padding:13px 14px;border-radius:12px;border:1px solid var(--linea);background:var(--rosa-claro);color:var(--negro);width:100%}
+textarea.inp{min-height:190px;resize:vertical;line-height:1.5}
+.dinero{position:relative}
+.dinero span{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-weight:600;color:var(--malva-profundo)}
+.dinero .inp{padding-left:30px;font-weight:600;font-size:20px;font-variant-numeric:tabular-nums}
+.help{font-size:13px;color:var(--gris-malva)}
+.err{font-size:13px;font-weight:500;color:#a3173f}
+.seg{display:flex;gap:8px}
+.seg label{flex:1;position:relative;font-weight:500}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg span{display:block;text-align:center;padding:12px 8px;border:1px solid var(--linea);border-radius:12px;background:var(--rosa-claro);font-size:15px;font-weight:500;color:var(--ciruela)}
+.seg input:checked + span{background:var(--ciruela);border-color:var(--ciruela);color:var(--blanco)}
+.seg input:focus-visible + span{outline:3px solid var(--malva);outline-offset:2px}
+.ok{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--gris-malva)}
+.ok input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--malva-profundo);flex:0 0 20px}
+.txtbtn{background:none;border:0;padding:0;color:var(--malva-profundo);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;align-self:flex-start}
+
+.sobre{display:flex;flex-direction:column;gap:6px;padding:14px 0;border-top:1px solid var(--linea)}
+.sobre-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.sobre-n{font-weight:600;color:var(--ciruela)}
+.sobre-m{font-weight:700;font-size:20px;color:var(--ciruela);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sobre-x{font-size:13px;color:var(--gris-malva)}
+.sobre-r{display:flex;align-items:center;gap:10px}
+.sobre-r input{flex:1;accent-color:var(--malva-profundo);height:28px;margin:0}
+.sobre-p{flex:0 0 44px;text-align:right;font-size:13px;font-weight:600;color:var(--malva-profundo);font-variant-numeric:tabular-nums}
+.plan{background:var(--rosa-claro);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.plan p{color:var(--ciruela);font-weight:500}
+.cta{border:1px solid var(--linea);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.cta p{color:var(--gris-malva)}
+
+.guion{border-top:1px solid var(--linea);padding-top:14px;display:flex;flex-direction:column;gap:10px}
+.guion h3{margin:0;font-size:15px;font-weight:600;color:var(--ciruela)}
+.guion blockquote{margin:0;padding:14px 16px;border-radius:14px;background:var(--rosa-claro);color:var(--negro);user-select:text;-webkit-user-select:text}
+.guion .btn{align-self:flex-start;padding:10px 16px;font-size:14px}
+
+.cuando{font-weight:600;color:var(--ciruela)}
+.puntos{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:var(--gris-malva)}
+.sugs{display:flex;gap:8px;flex-wrap:wrap}
+.sug{font-size:13px;font-weight:500;padding:8px 12px;border-radius:999px;border:1px solid var(--linea);background:var(--blanco);color:var(--malva-profundo);cursor:pointer;text-align:left}
+.nota{font-size:12px;border:1px dashed var(--malva);border-radius:10px;padding:9px 11px;color:var(--gris-malva)}
+.nota strong{color:var(--negro)}
+.msg{padding:14px 16px;border-radius:14px;background:var(--rosa-claro);color:var(--negro);user-select:text;-webkit-user-select:text}
+
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,14px);z-index:60;background:var(--negro);color:var(--blanco);font-size:14px;font-weight:500;padding:11px 16px;border-radius:12px;max-width:calc(100% - 32px);text-align:center;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+.demo-n{font-size:11px;color:#ffc2d4;margin-left:auto;text-align:right}
+.falta{margin:0;padding:10px 16px;background:#fff3cd;color:var(--negro);font-size:13px;font-weight:500;text-align:center}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.ok a,.pie a{color:var(--malva-profundo);font-weight:600;text-underline-offset:3px}
+.sheet > .btn{align-self:stretch}
+
+@media (prefers-reduced-motion:reduce){
+  .door.is-avail.is-today,.door.is-opening,.door.is-no,.sheet{animation:none}
+  .toast{transition:none}
+}
+
+/* ===== Capa navideña: noche de Navidad en los colores de la marca =====
+   Encabezado de noche con nieve, serie de luces y esferas; las casillas sin abrir son regalos con moño;
+   la barra de avance es un bastón de caramelo. Todo es adorno: si se borra este bloque, el calendario funciona igual. */
+:root{
+  --noche:#2b1730;
+  --oro:#e7c98a;
+  --oro-claro:#f6e3b4;
+  --oro-fuerte:#b08a45;
+}
+.head{position:relative;isolation:isolate;overflow:hidden;margin:0 -16px;padding:76px 20px 46px;
+  background:linear-gradient(165deg,var(--noche) 0%,var(--ciruela) 46%,#6d4470 100%)}
+.head .eyebrow,.head h1,.head .sub{position:relative;z-index:2}
+.head .eyebrow{color:var(--oro)}
+.head h1{color:var(--blanco)}
+.head .sub{color:#f3e4ec}
+.nieve{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.ventisca{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:24px;z-index:2;display:block;pointer-events:none}
+.ventisca path{fill:var(--pagina)}
+
+.luces{position:absolute;left:0;right:0;top:0;height:40px;z-index:3;pointer-events:none}
+.luces svg{position:absolute;left:0;top:0;width:100%;height:34px;overflow:visible}
+.luces path{fill:none;stroke:#160b19;stroke-width:1.5}
+.luces i{position:absolute;left:var(--x);top:var(--y);width:9px;height:12px;margin-left:-4.5px;border-radius:50%/42% 42% 58% 58%;
+  background:var(--c);box-shadow:0 0 9px 2px var(--c);animation:titilar 2.9s ease-in-out infinite;animation-delay:var(--d,0s)}
+.luces i::before{content:"";position:absolute;left:50%;top:-3px;width:5px;height:4px;margin-left:-2.5px;border-radius:1.5px;background:#160b19}
+.luces i:nth-of-type(4n+1){--c:#ffd9e8}
+.luces i:nth-of-type(4n+2){--c:var(--oro-claro)}
+.luces i:nth-of-type(4n+3){--c:#e6bfea}
+.luces i:nth-of-type(4n+4){--c:#fff7e8}
+.luces i:nth-of-type(3n){animation-duration:3.7s}
+@keyframes titilar{0%,100%{opacity:1}50%{opacity:.42}}
+
+.esferas{position:absolute;top:0;right:22px;width:84px;height:72px;z-index:3;pointer-events:none}
+.esfera{position:absolute;top:0;left:var(--i);width:var(--s);height:calc(var(--l) + var(--s));transform-origin:50% 0;
+  animation:mecer 5.2s ease-in-out infinite;animation-delay:var(--d,0s)}
+.esfera::before{content:"";position:absolute;left:50%;top:0;width:1px;height:var(--l);background:rgba(246,227,180,.75)}
+.esfera::after{content:"";position:absolute;left:0;bottom:0;width:var(--s);height:var(--s);border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 8%,transparent 9%),radial-gradient(circle at 36% 30%,var(--c2),var(--c1) 72%);
+  box-shadow:inset -2px -3px 5px rgba(0,0,0,.2),0 0 10px rgba(246,227,180,.25)}
+.e1{--i:0px;--s:15px;--l:34px;--c1:#c9a35a;--c2:#f6e3b4}
+.e2{--i:26px;--s:24px;--l:40px;--c1:#a773aa;--c2:#f6dce8;--d:-1.7s}
+.e3{--i:62px;--s:19px;--l:35px;--c1:#f1c9da;--c2:#ffffff;--d:-3.2s}
+@keyframes mecer{0%,100%{transform:rotate(-3.5deg)}50%{transform:rotate(3.5deg)}}
+
+/* Casillas sin abrir = regalos: tapa, listón dorado y moño. Al abrirse, el moño sale volando. */
+.door:not(.is-open){padding-top:22%}
+.door:not(.is-open) .num{font-size:clamp(22px,7.2vw,38px)}
+.door .lock{top:4px;right:6px;width:10px;height:10px}
+.door::before{content:"";position:absolute;left:0;right:0;top:0;height:22%;background:rgba(255,255,255,.15);border-bottom:1.5px solid rgba(201,163,90,.9);pointer-events:none}
+.door::after{content:"";position:absolute;left:50%;top:2%;width:30%;aspect-ratio:40/26;transform:translateX(-50%);pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 26'%3E%3Cg fill='%23e7c98a' stroke='%23b08a45' stroke-width='1' stroke-linejoin='round'%3E%3Cpath d='M20 11 13 24l4.5-2.5L20 15l2.5 6.5L27 24Z'/%3E%3Cpath d='M20 11C15 2 4 0 4 8s10 7 16 3Z'/%3E%3Cpath d='M20 11c5-9 16-11 16-3s-10 7-16 3Z'/%3E%3Ccircle cx='20' cy='11' r='3.4' fill='%23f6e3b4'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+.door.is-locked::before{background:rgba(124,79,128,.09)}
+.door.is-open::before,.door.is-open::after{display:none}
+.door.is-opening::after{animation:volar .43s ease forwards}
+.door.is-opening::before{animation:destaparse .43s ease forwards}
+@keyframes volar{to{transform:translate(-50%,-190%) rotate(24deg);opacity:0}}
+@keyframes destaparse{to{opacity:0}}
+
+/* Avance: bastón de caramelo en malva */
+.prog-bar{height:10px}
+.prog-fill{background:repeating-linear-gradient(135deg,var(--malva-profundo) 0 7px,#cfa6d1 7px 14px)}
+.prog-meta{top:-5px;bottom:-5px}
+
+/* La hoja del regalo se abre con su listón */
+.sheet{border-top:4px solid var(--oro)}
+
+@media (prefers-reduced-motion:reduce){
+  .luces i,.esfera,.door.is-opening::after,.door.is-opening::before{animation:none}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="demo" id="demo" role="region" aria-label="Modo prueba" hidden>
+    <span class="demo-k">Prueba</span>
+    <label class="sr" for="demo-dia">Simular qué día es hoy</label>
+    <button type="button" class="demo-b" data-act="demo-prev" aria-label="Día anterior">&lsaquo;</button>
+    <select id="demo-dia"></select>
+    <button type="button" class="demo-b" data-act="demo-next" aria-label="Día siguiente">&rsaquo;</button>
+    <span class="demo-n" id="demo-nota"></span>
+  </div>
+  <p class="falta" id="falta" hidden>Falta conectar esta página con tu hoja: pega la URL de tu script en la línea que dice API, al inicio del código de index.html.</p>
+
+  <main class="wrap">
+    <header class="head">
+      <canvas class="nieve" id="nieve" aria-hidden="true"></canvas>
+      <div class="luces" aria-hidden="true"><svg viewBox="0 0 100 34" preserveAspectRatio="none" focusable="false"><path d="M0,4 Q12.5,30 25,4 Q37.5,30 50,4 Q62.5,30 75,4 Q87.5,30 100,4" vector-effect="non-scaling-stroke"/></svg><i style="--x:5%;--y:15px;--d:0s"></i><i style="--x:12.5%;--y:20px;--d:-1.1s"></i><i style="--x:20%;--y:15px;--d:-2.2s"></i><i style="--x:30%;--y:15px;--d:-0.6s"></i><i style="--x:37.5%;--y:20px;--d:-1.7s"></i><i style="--x:45%;--y:15px;--d:-2.6s"></i><i style="--x:55%;--y:15px;--d:-0.3s"></i><i style="--x:62.5%;--y:20px;--d:-1.4s"></i><i style="--x:70%;--y:15px;--d:-2.0s"></i><i style="--x:80%;--y:15px;--d:-0.9s"></i><i style="--x:87.5%;--y:20px;--d:-2.4s"></i><i style="--x:95%;--y:15px;--d:-1.2s"></i></div>
+      <div class="esferas" aria-hidden="true"><span class="esfera e1"></span><span class="esfera e2"></span><span class="esfera e3"></span></div>
+      <p class="eyebrow" id="eyebrow">@marianaipd · diciembre 2026</p>
+      <h1>Adviento financiero</h1>
+      <p class="sub">24 regalos para tu futura yo. Se abre uno cada día, del 1 al 24 de diciembre.</p>
+      <svg class="ventisca" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0,12 V6 C10,1 18,9 30,6 S50,2 62,6 S84,10 100,4 V12 Z"/></svg>
+    </header>
+
+    <section class="hoy" id="hoy" aria-live="polite"></section>
+
+    <section class="cal" aria-labelledby="cal-t">
+      <div class="cal-head">
+        <h2 class="h" id="cal-t">Tu calendario</h2>
+        <p class="semana" id="semana"></p>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="prog" id="prog"></div>
+    </section>
+
+    <section class="vivo-strip" id="vivo" aria-label="Próxima clase en vivo" hidden></section>
+
+    <section class="lista" aria-labelledby="lista-t">
+      <h2 class="h" id="lista-t">Tus regalos abiertos</h2>
+      <div id="lista"></div>
+    </section>
+
+    <section class="ritual" aria-labelledby="ritual-t">
+      <h2 class="h" id="ritual-t">Hazlo costumbre</h2>
+      <div class="acciones">
+        <button type="button" class="btn btn-s" data-act="aviso">Avísame cada mañana</button>
+        <button type="button" class="btn btn-s" data-act="compartir">Regálaselo a una amiga</button>
+      </div>
+    </section>
+
+    <footer class="pie">
+      <p>Los regalos son para todas. La sesión con Mariana es solo para quien vive en México, por regulación.</p>
+      <p class="firma">tu amiga obsesionada con la libertad financiera femenina</p>
+      <p>Mariana Pérez · @marianaipd <span id="pie-aviso"></span></p>
+    </footer>
+  </main>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Regalo">
+  <div class="sheet" id="sheet"></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* Nieve y destellos del encabezado. Es solo adorno: si el teléfono pide menos movimiento, se quedan quietos,
+   y la animación se detiene cuando el encabezado no está a la vista. */
+(function () {
+  'use strict';
+  var c = document.getElementById('nieve'), caja = c && c.parentElement;
+  if (!c || !c.getContext) return;
+  var ctx = c.getContext('2d');
+  var calma = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var W = 0, H = 0, copos = [], destellos = [], t0 = 0, vivo = false, aLaVista = true, semilla = 24;
+  function azar() { semilla = (semilla * 16807) % 2147483647; return semilla / 2147483647; }
+  function armar() {
+    var r = caja.getBoundingClientRect();
+    var w = Math.max(1, Math.round(r.width)), h = Math.max(1, Math.round(r.height));
+    if (w === W && h === H) return;
+    W = w; H = h;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    c.width = W * dpr; c.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    semilla = 24; copos = []; destellos = [];
+    var n = Math.round(Math.min(72, Math.max(26, W / 9)));
+    for (var i = 0; i < n; i++) copos.push({ x: azar() * W, y: azar() * H, r: 0.9 + azar() * 2.1, v: 12 + azar() * 22, f: azar() * 6.28, a: 0.4 + azar() * 0.5 });
+    for (var j = 0; j < 8; j++) destellos.push({ x: 14 + azar() * (W - 28), y: 48 + azar() * (H * 0.55), r: 1.6 + azar() * 2.2, f: azar() * 6.28 });
+    if (calma || !vivo) dibujar(0);
+  }
+  function dibujar(ms) {
+    var t = ms / 1000, dt = Math.min(0.05, Math.max(0, t - t0)); t0 = t;
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = '#f6e3b4';
+    for (var j = 0; j < destellos.length; j++) {
+      var e = destellos[j], q = e.r * 2.2;
+      ctx.globalAlpha = calma ? 0.6 : 0.25 + 0.5 * (0.5 + 0.5 * Math.sin(t * 1.3 + e.f));
+      ctx.beginPath();
+      ctx.moveTo(e.x, e.y - q); ctx.quadraticCurveTo(e.x, e.y, e.x + q, e.y);
+      ctx.quadraticCurveTo(e.x, e.y, e.x, e.y + q); ctx.quadraticCurveTo(e.x, e.y, e.x - q, e.y);
+      ctx.quadraticCurveTo(e.x, e.y, e.x, e.y - q); ctx.fill();
+    }
+    ctx.fillStyle = '#ffffff';
+    for (var i = 0; i < copos.length; i++) {
+      var p = copos[i];
+      if (!calma) {
+        p.y += p.v * dt; p.x += Math.sin(t * 0.8 + p.f) * 8 * dt;
+        if (p.y > H + 4) { p.y = -4; p.x = azar() * W; }
+      }
+      ctx.globalAlpha = p.a;
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+  }
+  function cuadro(ms) { if (!vivo) return; dibujar(ms); requestAnimationFrame(cuadro); }
+  function revisar() {
+    var debe = !calma && aLaVista && !document.hidden;
+    if (debe && !vivo) { vivo = true; t0 = performance.now() / 1000; requestAnimationFrame(cuadro); }
+    else if (!debe) vivo = false;
+  }
+  armar();
+  if (window.ResizeObserver) new ResizeObserver(armar).observe(caja); else window.addEventListener('resize', armar);
+  if (window.IntersectionObserver) new IntersectionObserver(function (es) { aLaVista = es[0].isIntersecting; revisar(); }).observe(caja);
+  document.addEventListener('visibilitychange', revisar);
+  revisar();
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+
+  /* =====================================================================
+     LA ÚNICA LÍNEA QUE SE EDITA: pega entre las comillas la URL de tu script
+     (la que termina en /exec). Todo lo demás se cambia desde tu hoja.
+     ===================================================================== */
+  const API = 'https://script.google.com/macros/s/AKfycbw5InkwF6D0KgA3K5L7oVvpStb7-S6lR3GvfKfibjwt1cI7iUhnQmFY1qXzo-rsqds/exec';
+
+  // Si Google te dio la URL con /a/tu-dominio/ en medio, aquí se corrige sola a su forma pública.
+  const API_URL = API.trim().replace(/\/a\/macros\/[^/]+\//, '/macros/');
+  const LISTA = /^https?:\/\/\S+\/exec$/.test(API_URL);
+  const IG_BASE = 'https://ig.me/m/marianaipd';
+
+  const SEMANAS = [
+    { desde: 1,  hasta: 6,  t: 'Tu aguinaldo con nombre y apellido' },
+    { desde: 7,  hasta: 13, t: 'Tu retiro y lo que el SAT te regresa' },
+    { desde: 14, hasta: 20, t: 'Por si acaso' },
+    { desde: 21, hasta: 24, t: 'Tu 2027' }
+  ];
+
+  const GUIONES = [
+    { h: 'El intercambio que se salió de presupuesto',
+      t: 'Amigas, este año le entro al intercambio hasta $300. Si el tope queda más arriba, paso esta vez y me apunto para llevar el ponche.' },
+    { h: 'La vaquita de la oficina',
+      t: 'Gracias por organizarlo. Este mes ya tengo mi dinero asignado, así que esta vez no le entro. Cuenten conmigo para firmar la tarjeta.' },
+    { h: 'El préstamo que te da pena negar',
+      t: 'Te quiero y me importa lo que estás pasando. Prestarte no puedo, porque ese dinero ya tiene destino. Lo que sí puedo es sentarme contigo a revisar opciones.' }
+  ];
+
+  const SOBRES = [
+    { n: 'Pendientes', x: 'Deudas, pagos de enero y lo que ya debes.' },
+    { n: 'Futura yo',  x: 'Fondo de emergencia, retiro y tus metas.' },
+    { n: 'Gusto',      x: 'Regalos, festejos y lo que se te antoje, sin culpa.' }
+  ];
+
+  const SUGS = ['Hoy lo que más me preocupa del dinero es', 'Para cuando leas esto quiero haber', 'Te prometo que'];
+
+  /* ---------- Lo que viene en la liga ---------- */
+  const Q = new URLSearchParams(location.search);
+  const PRUEBA = Q.get('prueba')
+    ? { clave: Q.get('prueba'), dia: Math.max(0, Math.min(26, parseInt(Q.get('dia') || '1', 10) || 0)) }
+    : null;
+  const ORIGEN = (Q.get('o') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 30);
+  const TOKEN_URL = (Q.get('c') || '').replace(/[^a-z0-9]/gi, '');
+
+  /* ---------- Utilidades ---------- */
+  const $ = (s, r) => (r || document).querySelector(s);
+  const esc = s => String(s === null || s === undefined ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const pesos = n => '$' + Math.round(n).toLocaleString('es-MX');
+  const soloDigitos = v => String(v).replace(/\D/g, '').slice(0, 9);
+  const okDia = n => Number.isInteger(n) && n >= 1 && n <= 24;
+  const urlOk = u => /^https?:\/\//i.test(String(u || ''));
+
+  const fLargo = new Intl.DateTimeFormat('es-MX', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+  const fDia = new Intl.DateTimeFormat('es-MX', { weekday: 'short', timeZone: 'UTC' });
+  const fecha = d => new Date(Date.UTC(2026, 11, d, 12));
+  const largo = d => fLargo.format(fecha(d)).replace(',', '');
+  const corto = d => fDia.format(fecha(d)).replace('.', '');
+
+  function hoyCDMX() {
+    try {
+      return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Mexico_City', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    } catch (e) {
+      return new Date().toISOString().slice(0, 10);
+    }
+  }
+  // 0 = antes del 1 de diciembre · 1 a 24 = casilla del día · 25 = después del 24 · 26 = cerrado
+  function indiceDia(iso) {
+    if (iso < '2026-12-01') return 0;
+    if (iso <= '2026-12-24') return parseInt(iso.slice(8, 10), 10);
+    return iso <= '2027-01-06' ? 25 : 26;
+  }
+  function diasParaAbrir() {
+    const h = hoyCDMX().split('-').map(Number);
+    return Math.round((Date.UTC(2026, 11, 1) - Date.UTC(h[0], h[1] - 1, h[2])) / 86400000);
+  }
+
+  /* Color de cada casilla: el degradado de portada en 24 pasos */
+  const h2r = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  const r2h = r => '#' + r.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+  const mix = (a, b, t) => { const A = h2r(a), B = h2r(b); return r2h(A.map((v, i) => v + (B[i] - v) * t)); };
+  const lum = h => {
+    const c = h2r(h).map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  };
+  const contraste = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+  const PASOS = ['#3d2540', '#7c4f80', '#b784b4', '#f6dce8'];
+  function tono(d) {
+    const t = (d - 1) / 23 * 3;
+    const i = Math.min(2, Math.floor(t));
+    return mix(PASOS[i], PASOS[i + 1], t - i);
+  }
+  function estilo(d) {
+    const c = tono(d);
+    const ink = contraste('#ffffff', c) >= contraste('#3d2540', c) ? '#ffffff' : '#3d2540';
+    const edge = lum(c) > 0.5 ? '#b784b4' : c;
+    return '--door:' + c + ';--soft:' + mix(c, '#fdf6fa', 0.68) + ';--ink:' + ink + ';--edge:' + edge;
+  }
+
+  function repartir(p, i, v) {
+    v = Math.max(0, Math.min(100, Math.round(v)));
+    const o = [0, 1, 2].filter(j => j !== i);
+    const resto = 100 - v;
+    const suma = p[o[0]] + p[o[1]];
+    const a = suma === 0 ? Math.round(resto / 2) : Math.round(resto * p[o[0]] / suma);
+    const out = p.slice();
+    out[i] = v; out[o[0]] = a; out[o[1]] = resto - a;
+    return out;
+  }
+
+  function gcal(o) {
+    const q = ['action=TEMPLATE', 'text=' + encodeURIComponent(o.texto), 'dates=' + o.ini + '/' + o.fin];
+    if (o.detalles) q.push('details=' + encodeURIComponent(o.detalles));
+    if (o.recur) q.push('recur=' + encodeURIComponent(o.recur));
+    return 'https://calendar.google.com/calendar/render?' + q.join('&');
+  }
+  // "2026-12-15 19:00" (hora de la CDMX) → texto para leer y horas para el calendario
+  function partesCuando(s) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})[ T](\d{1,2}):(\d{2})/.exec(String(s || ''));
+    if (!m) return null;
+    const y = +m[1], mo = +m[2], d = +m[3], h = +m[4], mi = +m[5];
+    const ini = new Date(Date.UTC(y, mo - 1, d, h + 6, mi));
+    const f = x => x.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    const dia = fLargo.format(new Date(Date.UTC(y, mo - 1, d, 12))).replace(',', '');
+    const h12 = ((h + 11) % 12 + 1) + ':' + String(mi).padStart(2, '0') + (h < 12 ? ' am' : ' pm');
+    return { ini: f(ini), fin: f(new Date(ini.getTime() + 3600000)), texto: dia.charAt(0).toUpperCase() + dia.slice(1) + ', ' + h12 + ' (hora del centro de México)' };
+  }
+
+  /* ---------- Estado ---------- */
+  const KEY = PRUEBA ? 'adviento-2026-prueba' : 'adviento-2026';
+  const S = { token: '', nombre: '', mx: false, hoy: null, abiertas: [], cola: [], regalos: {}, conf: {}, vivo: null, cerrado: false, claveMala: false };
+
+  function cargar() {
+    try {
+      const o = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (!o || typeof o !== 'object') return;
+      if (typeof o.token === 'string') S.token = o.token;
+      if (typeof o.nombre === 'string') S.nombre = o.nombre.slice(0, 40);
+      S.mx = !!o.mx;
+      if (Array.isArray(o.abiertas)) S.abiertas = o.abiertas.filter(okDia);
+      if (Array.isArray(o.cola)) S.cola = o.cola.filter(okDia);
+      if (o.regalos && typeof o.regalos === 'object') S.regalos = o.regalos;
+      if (o.conf && typeof o.conf === 'object') S.conf = o.conf;
+      if (o.vivo && typeof o.vivo === 'object') S.vivo = o.vivo;
+      if (!PRUEBA && o.fecha === hoyCDMX() && Number.isInteger(o.hoy)) S.hoy = o.hoy;
+    } catch (e) { /* sin almacenamiento: funciona igual, solo no recuerda */ }
+  }
+  function guardar() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify({
+        token: S.token, nombre: S.nombre, mx: S.mx, abiertas: S.abiertas, cola: S.cola,
+        regalos: S.regalos, conf: S.conf, vivo: S.vivo, hoy: S.hoy, fecha: hoyCDMX()
+      }));
+    } catch (e) { /* idem */ }
+  }
+
+  const idx = () => (S.hoy !== null ? S.hoy : (PRUEBA ? PRUEBA.dia : indiceDia(hoyCDMX())));
+  function estado(d) {
+    const i = idx();
+    if (i >= 26 || d > Math.min(i, 24)) return 'locked';
+    return S.abiertas.includes(d) ? 'open' : 'avail';
+  }
+  const semanaDe = d => SEMANAS.findIndex(s => d >= s.desde && d <= s.hasta);
+
+  /* ---------- Hablar con la hoja ---------- */
+  async function llamar(accion, datos, alSalir) {
+    const cuerpo = Object.assign({ accion: accion }, datos || {});
+    if (PRUEBA) cuerpo.prueba = PRUEBA;
+    const r = await fetch(API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },   // así el navegador no pide permiso previo
+      body: JSON.stringify(cuerpo),
+      keepalive: !!alSalir
+    });
+    if (!r.ok) throw new Error('http ' + r.status);
+    return r.json();
+  }
+
+  function aplicar(r) {
+    S.nombre = String(r.nombre || '').slice(0, 40);
+    S.mx = !!r.mx;
+    S.hoy = Number.isInteger(r.hoy) ? r.hoy : S.hoy;
+    S.cerrado = !!r.cerrado;
+    S.conf = r.conf || {};
+    S.vivo = r.vivo || null;
+    S.regalos = r.regalos || {};
+    S.claveMala = !!PRUEBA && !r.prueba;
+    const tope = Math.min(S.hoy === null ? 24 : S.hoy, 24);
+    const todas = (r.abiertas || []).concat(S.cola).filter(okDia).filter(d => d <= tope);
+    S.abiertas = Array.from(new Set(todas)).sort((a, b) => a - b);
+    S.cola = S.cola.filter(d => d <= tope);
+    guardar();
+  }
+
+  let refrescando = null;
+  function refrescar() {
+    if (!LISTA) return Promise.resolve(false);
+    if (refrescando) return refrescando;
+    refrescando = (async () => {
+      try {
+        if (S.token) {
+          const r = await llamar('estado', { token: S.token });
+          if (r.ok) aplicar(r);
+          else if (r.error === 'sin_registro') {
+            S.token = ''; S.nombre = ''; S.abiertas = []; S.cola = []; S.regalos = {};
+            guardar();
+          }
+        }
+        if (!S.token) {
+          const c = await llamar('config', {});
+          if (c.ok) {
+            S.hoy = Number.isInteger(c.hoy) ? c.hoy : S.hoy;
+            S.conf = c.conf || {};
+            S.vivo = c.vivo || null;
+            S.claveMala = !!PRUEBA && !c.prueba;
+            guardar();
+          }
+        }
+        return true;
+      } catch (e) {
+        return false;   // sin conexión: se queda con lo que tenía guardado
+      } finally {
+        refrescando = null;
+        pintar();
+        vaciarCola();
+      }
+    })();
+    return refrescando;
+  }
+
+  // Avisa a la hoja de cada casilla abierta. Si no hay conexión, lo reintenta en la siguiente visita.
+  let enviando = false;
+  function vaciarCola() {
+    if (!LISTA || !S.token || !S.cola.length || enviando) return;
+    enviando = true;
+    const d = S.cola[0];
+    llamar('abrir', { token: S.token, dia: d }).then(r => {
+      if (r.ok || r.error === 'candado' || r.error === 'datos' || r.error === 'cerrado') {
+        S.cola = S.cola.filter(x => x !== d);
+        if (r.error === 'candado') S.abiertas = S.abiertas.filter(x => x !== d);
+        guardar();
+        if (r.error === 'candado') pintar();
+      }
+      enviando = false;
+      if (r.ok && S.cola.length) vaciarCola();
+    }).catch(() => { enviando = false; });
+  }
+
+  /* ---------- Pintar ---------- */
+  const ICON_LOCK = '<svg class="lock" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="5.2" width="8" height="5.8" rx="1.4" fill="currentColor"/><path d="M3.8 5.2V3.9a2.2 2.2 0 0 1 4.4 0v1.3" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>';
+  const ICON_CHECK = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 6.3l2.2 2.2 4.6-4.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const titulo = d => (S.regalos[d] && S.regalos[d].t) || 'Casilla ' + d;
+
+  function pintarHoy() {
+    const i = idx();
+    let h = '';
+    if (i >= 26) {
+      h = '<div class="hoy-txt"><p class="kick">Hasta el próximo diciembre</p><p class="hoy-t">El calendario de adviento ya cerró</p>' +
+          '<p class="hoy-n">Gracias por abrirlo conmigo. Nos vemos en Instagram: @marianaipd.</p></div>';
+    } else if (i === 0) {
+      const f = diasParaAbrir();
+      const cuenta = f > 1 ? 'Faltan ' + f + ' días. ' : (f === 1 ? 'Falta 1 día. ' : '');
+      h = '<div class="hoy-txt"><p class="kick">Muy pronto</p><p class="hoy-t">La primera casilla se abre el martes 1 de diciembre</p>' +
+          '<p class="hoy-n">' + cuenta + (S.token ? 'Ya estás dentro: ese día te aviso por correo.' : 'Aparta tu lugar y ese día te aviso.') + '</p></div>' +
+          (S.token ? '' : '<button type="button" class="btn btn-p" data-act="registro">Apartar mi lugar</button>');
+    } else if (i === 25) {
+      const faltan = 24 - S.abiertas.length;
+      h = '<div class="hoy-txt"><p class="kick">Calendario completo</p><p class="hoy-t">Las 24 casillas están abiertas hasta el 6 de enero</p>' +
+          '<p class="hoy-n">' + (faltan > 0 ? 'Te faltan ' + faltan + ' por abrir.' : 'Ya abriste todas.') + '</p></div>';
+    } else {
+      const abierta = S.abiertas.includes(i);
+      let pend = 0;
+      for (let d = 1; d < i; d++) if (!S.abiertas.includes(d)) pend++;
+      const nota = pend > 0 ? 'Tienes ' + pend + (pend === 1 ? ' casilla anterior' : ' casillas anteriores') + ' sin abrir.' : 'Vas al día con tus casillas.';
+      h = '<div class="hoy-txt"><p class="kick">Hoy, ' + esc(largo(i)) + '</p>' +
+          '<p class="hoy-t">' + (abierta ? esc(titulo(i)) : 'Tu regalo de hoy ya se puede abrir') + '</p>' +
+          '<p class="hoy-n">' + nota + '</p></div>' +
+          '<button type="button" class="btn btn-p" data-act="door" data-d="' + i + '">' + (abierta ? 'Ver mi regalo de hoy' : 'Abrir la casilla ' + i) + '</button>';
+    }
+    $('#hoy').innerHTML = h;
+    $('#eyebrow').textContent = S.token && S.nombre ? 'Holiii, ' + S.nombre : '@marianaipd · diciembre 2026';
+  }
+
+  function pintarGrid() {
+    const i = idx();
+    let html = '';
+    for (let d = 1; d <= 24; d++) {
+      const e = estado(d), hoy = d === i;
+      let tag, aria, extra = '';
+      if (e === 'locked') { tag = corto(d); aria = 'Casilla ' + d + '. Se abre el ' + largo(d) + '.'; extra = ICON_LOCK; }
+      else if (e === 'open') { tag = hoy ? 'hoy' : 'abierta'; aria = 'Casilla ' + d + ', abierta: ' + titulo(d) + '.'; extra = '<span class="check">' + ICON_CHECK + '</span>'; }
+      else { tag = hoy ? 'hoy' : 'abrir'; aria = 'Casilla ' + d + ', lista para abrir.'; }
+      html += '<button type="button" class="door is-' + e + (hoy ? ' is-today' : '') + '" data-act="door" data-d="' + d + '" style="' + estilo(d) + '" aria-label="' + esc(aria) + '">' +
+        '<span class="num" aria-hidden="true">' + d + '</span><span class="tag" aria-hidden="true">' + tag + '</span>' + extra + '</button>';
+    }
+    $('#grid').innerHTML = html;
+    const s = i >= 1 && i <= 24 ? semanaDe(i) : -1;
+    $('#semana').textContent = s >= 0 ? 'Semana ' + (s + 1) + ': ' + SEMANAS[s].t : (i === 0 ? '24 casillas, una por día' : (i === 25 ? 'Las cuatro semanas, completas' : ''));
+  }
+
+  function pintarProg() {
+    const n = S.abiertas.length;
+    const premio = !!S.conf.premio;   // se enciende y se apaga desde la pestaña Ajustes
+    let txt = '<strong>Llevas ' + n + ' de 24.</strong>';
+    if (premio) txt += n >= 20 ? ' Ya ganaste el cuaderno completo: te llega a tu correo cuando cierre el calendario.' : ' Al abrir 20 te mando el cuaderno completo en PDF.';
+    $('#prog').innerHTML = '<div class="prog-bar" role="img" aria-label="' + n + ' de 24 casillas abiertas"><div class="prog-fill" style="width:' + (n / 24 * 100).toFixed(2) + '%"></div>' + (premio ? '<div class="prog-meta"></div>' : '') + '</div><p class="prog-txt">' + txt + '</p>';
+  }
+
+  function pintarVivo() {
+    const el = $('#vivo'), v = S.vivo, i = idx();
+    const p = v && i <= 24 && v.d >= Math.max(i, 1) ? partesCuando(v.cuando) : null;
+    if (!p) { el.hidden = true; el.innerHTML = ''; return; }
+    el.hidden = false;
+    el.innerHTML = '<div class="v-txt"><p class="kick">' + (i === v.d ? 'Hoy hay clase en vivo' : 'Próxima clase en vivo') + '</p>' +
+      '<p class="v-t">' + esc(String(v.t || '').replace(/^En vivo:\s*/i, '')) + '</p><p class="v-c">' + esc(p.texto) + '</p></div>' +
+      '<a class="link" href="' + esc(gcal({ texto: 'Clase en vivo con @marianaipd', ini: p.ini, fin: p.fin, detalles: 'La liga de Zoom está en la casilla ' + v.d + ' de tu calendario de adviento: ' + miLiga() })) + '" target="_blank" rel="noopener">Agendarla</a>';
+  }
+
+  function pintarLista() {
+    const ab = S.abiertas.slice().sort((a, b) => a - b);
+    if (!ab.length) { $('#lista').innerHTML = '<p class="vacio">Todavía no abres ninguna. Empieza por la de hoy y aquí se van guardando.</p>'; return; }
+    $('#lista').innerHTML = ab.map(d => {
+      const g = S.regalos[d] || {};
+      return '<button type="button" class="row" data-act="door" data-d="' + d + '" style="' + estilo(d) + '">' +
+        '<span class="row-n" aria-hidden="true"><span>' + d + '</span></span>' +
+        '<span class="row-b"><span class="row-t">' + esc(titulo(d)) + '</span><span class="row-m">' + esc(g.tipo ? g.tipo + ' · ' : '') + esc(largo(d)) + '</span></span>' +
+        '<span class="row-go" aria-hidden="true">&rsaquo;</span></button>';
+    }).join('');
+  }
+
+  function pintarPrueba() {
+    const bar = $('#demo');
+    if (!PRUEBA) { bar.hidden = true; return; }
+    bar.hidden = false;
+    const sel = $('#demo-dia');
+    if (!sel.options.length) {
+      let o = '<option value="0">Hoy: antes del 1 dic</option>';
+      for (let d = 1; d <= 24; d++) o += '<option value="' + d + '">Hoy: ' + corto(d) + ' ' + d + ' dic</option>';
+      o += '<option value="25">Hoy: después del 24</option><option value="26">Hoy: ya cerró</option>';
+      sel.innerHTML = o;
+    }
+    sel.value = String(PRUEBA.dia);
+    $('#demo-nota').textContent = S.claveMala ? 'La clave no coincide con la de Ajustes' : '';
+  }
+
+  function pintar() {
+    let falta = '';
+    if (!LISTA) {
+      falta = !/^https?:/i.test(API_URL)
+        ? 'Falta conectar esta página con tu hoja: pega la URL de tu script en la línea que dice API, al inicio del código de index.html.'
+        : 'La URL de tu script no se ve completa: tiene que empezar con https:// y terminar en /exec.';
+    } else if (PRUEBA && S.conf.reg === false) {
+      falta = 'Falta el link de tu aviso de privacidad en la pestaña Ajustes. Mientras falte, nadie puede registrarse.';
+    }
+    $('#falta').textContent = falta;
+    $('#falta').hidden = !falta;
+    pintarPrueba(); pintarHoy(); pintarGrid(); pintarProg(); pintarVivo(); pintarLista();
+    const a = $('#pie-aviso');
+    a.innerHTML = urlOk(S.conf.aviso) ? '· <a class="link" href="' + esc(S.conf.aviso) + '" target="_blank" rel="noopener">Aviso de privacidad</a>' : '';
+  }
+
+  /* ---------- Hojas ---------- */
+  let focoSel = null;
+  let tt = null;
+  function abrirHoja(html, etiqueta, sel) {
+    focoSel = sel || null;
+    clearTimeout(tt);
+    $('#toast').classList.remove('is-on');
+    $('#sheet').innerHTML = html;
+    $('#modal').setAttribute('aria-label', etiqueta);
+    $('#modal').classList.add('is-on');
+    $('#app').inert = true;
+    document.documentElement.classList.add('lock');
+    $('#sheet').scrollTop = 0;
+    const c = $('#sheet [data-act="cerrar"]');
+    if (c) c.focus();
+  }
+  function cerrarHoja() {
+    if (!$('#modal').classList.contains('is-on')) return;
+    $('#modal').classList.remove('is-on');
+    $('#sheet').innerHTML = '';
+    $('#app').inert = false;
+    document.documentElement.classList.remove('lock');
+    const f = focoSel ? $(focoSel) : null;
+    if (f) f.focus();
+  }
+
+  const btnCerrar = '<button type="button" class="close" data-act="cerrar" aria-label="Cerrar">&times;</button>';
+  function cabeza(d, g) {
+    return '<div class="sheet-head"><div class="sheet-meta"><p class="kick">Casilla ' + d + ' · ' + esc(largo(d)) + '</p>' +
+      '<h2 class="gt">' + esc(g.t || 'Casilla ' + d) + '</h2>' +
+      '<p class="chips">' + (g.tipo ? '<span class="chip">' + esc(g.tipo) + '</span>' : '') + '<span class="chip">' + (g.esp === 'vivo' ? '1 hora' : '5 minutos') + '</span></p></div>' + btnCerrar + '</div>';
+  }
+  function cabezaSimple(kick, t) {
+    return '<div class="sheet-head"><div class="sheet-meta"><p class="kick">' + esc(kick) + '</p><h2 class="gt">' + esc(t) + '</h2></div>' + btnCerrar + '</div>';
+  }
+
+  // La invitación a cita o al taller. Solo la ve quien dijo que vive en México.
+  function invitacion(d, g, antes) {
+    if (!S.mx || !g.inv) return '';
+    const c = S.conf || {};
+    const intro = antes ? '<p>' + esc(antes) + '</p>' : '';
+    if (g.inv === 'taller' && c.taller && urlOk(c.taller.link)) {
+      return '<div class="cta">' + intro + '<p>' + esc(c.taller.txt) + '</p>' +
+        '<a class="btn btn-p" data-act="interes" data-tipo="taller" data-d="' + d + '" href="' + esc(c.taller.link) + '" target="_blank" rel="noopener">' + esc(c.taller.btn) + '</a></div>';
+    }
+    if (urlOk(c.calendly)) {
+      const cita = c.cita || {};
+      return '<div class="cta">' + intro + '<p>' + esc(cita.txt || '') + '</p>' +
+        '<a class="btn btn-p" data-act="interes" data-tipo="cita" data-d="' + d + '" href="' + esc(c.calendly) + '" target="_blank" rel="noopener">' + esc(cita.btn || 'Quiero revisarlo con Mariana') + '</a></div>';
+    }
+    return '';
+  }
+  const soloMexico = '<div class="cta"><p>Por regulación solo puedo asesorar a quien vive en México. El regalo sí es todo tuyo: úsalo donde estés.</p></div>';
+
+  /* Los 3 sobres */
+  const SOB = { monto: 0, p: [40, 40, 20] };
+  function hojaSobres(d, g) {
+    return cabeza(d, g) +
+      '<p class="lead">Tu aguinaldo no es un regalo: es salario que ya trabajaste. Dale destino antes de que llegue, porque el dinero sin destino se va solito.</p>' +
+      '<div class="bloque">' +
+        '<div class="field"><label for="so-monto">¿Cuánto te va a llegar de aguinaldo?</label>' +
+          '<div class="dinero"><span aria-hidden="true">$</span><input class="inp" id="so-monto" type="text" inputmode="numeric" autocomplete="off" placeholder="0"></div></div>' +
+        '<button type="button" class="txtbtn" data-act="so-nose" aria-expanded="false" aria-controls="so-ayuda">No sé cuánto me toca</button>' +
+        '<div class="bloque" id="so-ayuda" hidden>' +
+          '<div class="field"><label for="so-sueldo">Tu sueldo mensual, antes de impuestos</label>' +
+            '<div class="dinero"><span aria-hidden="true">$</span><input class="inp" id="so-sueldo" type="text" inputmode="numeric" autocomplete="off" placeholder="0"></div></div>' +
+          '<p class="help" id="so-est">Por ley te tocan al menos 15 días de salario si trabajaste el año completo, y la parte proporcional si no.</p>' +
+          '<button type="button" class="btn btn-s" id="so-usar" data-act="so-usar" disabled>Usar este monto</button>' +
+        '</div>' +
+      '</div>' +
+      '<div>' + SOBRES.map((s, i) =>
+        '<div class="sobre"><div class="sobre-top"><span class="sobre-n">' + s.n + '</span><span class="sobre-m" id="so-m' + i + '">$0</span></div>' +
+        '<p class="sobre-x">' + s.x + '</p>' +
+        '<div class="sobre-r"><input type="range" id="so-r' + i + '" min="0" max="100" step="5" value="' + SOB.p[i] + '" aria-label="Porcentaje para ' + s.n + '"><span class="sobre-p" id="so-p' + i + '">' + SOB.p[i] + '%</span></div></div>'
+      ).join('') + '</div>' +
+      '<p class="help">Es una propuesta para empezar. Mueve las barras hasta que se parezca a tu realidad: siempre suman 100%.</p>' +
+      '<div class="plan"><p id="so-plan"></p><button type="button" class="btn btn-p" id="so-copiar" data-act="so-copiar">Copiar mi plan</button></div>' +
+      (S.mx ? invitacion(d, g, '¿Y el sobre de tu futura yo, dónde lo pones para que no se quede en tu cuenta de siempre?') : soloMexico);
+  }
+  function montos() {
+    const a = Math.round(SOB.monto * SOB.p[0] / 100), b = Math.round(SOB.monto * SOB.p[1] / 100);
+    return [a, b, Math.max(0, SOB.monto - a - b)];
+  }
+  function textoPlan() {
+    const m = montos();
+    return 'De mis ' + pesos(SOB.monto) + ' de aguinaldo: ' + pesos(m[0]) + ' a pendientes, ' + pesos(m[1]) + ' a mi futura yo y ' + pesos(m[2]) + ' a mi gusto.';
+  }
+  function pintarSobres() {
+    if (!$('#so-plan')) return;
+    const m = montos();
+    for (let i = 0; i < 3; i++) {
+      $('#so-m' + i).textContent = pesos(m[i]);
+      $('#so-p' + i).textContent = SOB.p[i] + '%';
+      $('#so-r' + i).value = SOB.p[i];
+    }
+    $('#so-plan').textContent = SOB.monto > 0 ? textoPlan() : 'Escribe tu aguinaldo arriba y aquí aparece tu plan.';
+    $('#so-copiar').disabled = !(SOB.monto > 0);
+  }
+
+  function hojaGuiones(d, g) {
+    return cabeza(d, g) +
+      '<p class="lead">Decir que no también es cuidar tu dinero. Copia el que necesites y mándalo tal cual.</p>' +
+      GUIONES.map((x, i) =>
+        '<div class="guion"><h3>' + esc(x.h) + '</h3><blockquote>' + esc(x.t) + '</blockquote>' +
+        '<button type="button" class="btn btn-s" data-act="copiar-guion" data-i="' + i + '">Copiar</button></div>'
+      ).join('') +
+      '<p class="help">No necesitas dar explicaciones largas. Una frase amable y clara alcanza.</p>' +
+      invitacion(d, g);
+  }
+
+  function hojaVivo(d, g) {
+    const p = partesCuando(g.cuando), i = idx();
+    let cuerpo = '';
+    if (p) cuerpo += '<p class="cuando">' + esc(p.texto) + ', por Zoom</p>';
+    if (g.x) cuerpo += '<p class="lead">' + esc(g.x) + '</p>';
+    if (i > d) {
+      cuerpo += urlOk(g.link)
+        ? '<a class="btn btn-p" href="' + esc(g.link) + '" target="_blank" rel="noopener">' + esc(g.boton || 'Ver la grabación') + '</a>'
+        : '<p class="lead">Esta clase ya pasó. La grabación se sube aquí en cuanto esté lista.</p>';
+    } else {
+      cuerpo += urlOk(g.link)
+        ? '<a class="btn btn-p" href="' + esc(g.link) + '" target="_blank" rel="noopener">' + esc(g.boton || 'Entrar a la clase') + '</a>'
+        : '<p class="help">La liga de Zoom aparece aquí antes de la clase y también te llega por correo.</p>';
+      if (p) cuerpo += '<a class="btn btn-s" href="' + esc(gcal({ texto: 'Clase en vivo con @marianaipd', ini: p.ini, fin: p.fin, detalles: 'La liga de Zoom está en la casilla ' + d + ' de tu calendario de adviento: ' + miLiga() })) + '" target="_blank" rel="noopener">Agregar a mi Google Calendar</a>';
+      cuerpo += '<p class="help">Si no puedes conectarte, la grabación se queda en esta casilla.</p>';
+    }
+    return cabeza(d, g) + cuerpo + invitacion(d, g);
+  }
+
+  function hojaCarta(d, g) {
+    return cabeza(d, g) +
+      '<p class="lead">Escríbele a la tú de diciembre de 2027. La guardo y te la mando a tu correo el 1 de diciembre de 2027.</p>' +
+      '<div class="field"><label for="carta-txt">Tu carta</label>' +
+      '<textarea class="inp" id="carta-txt" maxlength="4000">Querida yo de diciembre de 2027:\n\n</textarea></div>' +
+      '<div class="bloque"><p class="help">Si no sabes por dónde empezar, toca una:</p><div class="sugs">' +
+      SUGS.map((s, i) => '<button type="button" class="sug" data-act="sug" data-i="' + i + '">' + esc(s) + '…</button>').join('') + '</div></div>' +
+      '<button type="button" class="btn btn-p" data-act="carta-guardar">Guardar mi carta</button>' +
+      '<div id="carta-ok" aria-live="polite"></div>';
+  }
+
+  function hojaLink(d, g) {
+    const listo = g.listo && urlOk(g.link);
+    return cabeza(d, g) +
+      (g.x ? '<p class="lead">' + esc(g.x) + '</p>' : '') +
+      (listo
+        ? '<a class="btn btn-p" href="' + esc(g.link) + '" target="_blank" rel="noopener">' + esc(g.boton || 'Abrir mi regalo') + '</a>'
+        : '<p class="lead">Este regalo se está terminando de envolver. Vuelve en un ratito.</p>') +
+      (listo ? invitacion(d, g) : '');
+  }
+
+  function hojaRegalo(d, g) {
+    if (g.esp === 'sobres') return hojaSobres(d, g);
+    if (g.esp === 'guiones') return hojaGuiones(d, g);
+    if (g.esp === 'vivo') return hojaVivo(d, g);
+    if (g.esp === 'carta') return hojaCarta(d, g);
+    return hojaLink(d, g);
+  }
+
+  function hojaRegistro(conRegalo) {
+    const aviso = urlOk(S.conf.aviso)
+      ? 'Leí el <a href="' + esc(S.conf.aviso) + '" target="_blank" rel="noopener">aviso de privacidad</a>.'
+      : 'Leí el aviso de privacidad.';
+    return cabezaSimple('Solo una vez', conRegalo ? 'Antes de abrir tu primer regalo' : 'Aparta tu lugar') +
+      '<p class="lead">Dime cómo te llamas y a dónde te aviso de los regalos que siguen.</p>' +
+      '<form class="bloque" id="reg" novalidate>' +
+        '<div class="field"><label for="reg-nombre">Tu nombre</label><input class="inp" id="reg-nombre" type="text" autocomplete="given-name" maxlength="40"><p class="err" id="e-nombre" hidden>Escribe tu nombre.</p></div>' +
+        '<div class="field"><label for="reg-correo">Tu correo</label><input class="inp" id="reg-correo" type="email" inputmode="email" autocomplete="email" autocapitalize="none" maxlength="120"><p class="err" id="e-correo" hidden>Revisa tu correo: le falta algo.</p></div>' +
+        '<input class="hp" id="reg-sitio" type="text" name="sitio" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+        '<fieldset class="field"><legend>¿Vives en México?</legend><div class="seg">' +
+          '<label><input type="radio" name="mx" id="reg-mx-si" value="si"><span>Sí</span></label>' +
+          '<label><input type="radio" name="mx" id="reg-mx-no" value="no"><span>No, en otro país</span></label></div>' +
+          '<p class="help">Los regalos son para todas. Por regulación, solo puedo asesorar a quien vive en México.</p>' +
+          '<p class="err" id="e-mx" hidden>Elige una opción.</p></fieldset>' +
+        '<div class="field"><label class="ok" for="reg-ok"><input type="checkbox" id="reg-ok"><span>Acepto recibir los avisos del calendario y contenido de @marianaipd. ' + aviso + '</span></label><p class="err" id="e-ok" hidden>Necesito tu permiso para poder avisarte.</p></div>' +
+        '<button type="submit" class="btn btn-p">' + (conRegalo ? 'Abrir mi regalo' : 'Apartar mi lugar') + '</button>' +
+        '<p class="err" id="e-red" hidden></p>' +
+        '<p class="help">¿Ya te habías registrado? Pon el mismo correo y entras a tu calendario.</p>' +
+      '</form>';
+  }
+
+  function miLiga() {
+    return location.origin + location.pathname + (S.token && !PRUEBA ? '?c=' + S.token : '');
+  }
+  function textoInvitacion() {
+    return 'Te regalo el calendario de adviento financiero de @marianaipd: 24 regalitos para ordenar tu dinero en diciembre, uno por día. Mándale ADVIENTO por DM y te llega: ' + (urlOk(S.conf.ig) ? S.conf.ig : IG_BASE);
+  }
+  function hojaCompartir() {
+    const t = textoInvitacion();
+    return cabezaSimple('Para una amiga', 'Regálale el calendario') +
+      '<p class="lead">Mándale este mensaje. Cuando me escriba ADVIENTO por DM, le llega su calendario.</p>' +
+      '<p class="msg">' + esc(t) + '</p>' +
+      '<a class="btn btn-p" href="https://wa.me/?text=' + encodeURIComponent(t) + '" target="_blank" rel="noopener">Mandarlo por WhatsApp</a>' +
+      '<button type="button" class="btn btn-s" data-act="copiar-invitacion">Copiar el mensaje</button>';
+  }
+  function hojaAviso() {
+    const g = gcal({
+      texto: 'Abre tu casilla de hoy: Adviento financiero',
+      ini: '20261201T140000Z', fin: '20261201T141000Z',
+      detalles: 'Tu regalo de hoy ya se puede abrir: ' + miLiga(),
+      recur: 'RRULE:FREQ=DAILY;COUNT=24'
+    });
+    return cabezaSimple('Un aviso al día', 'Avísame cada mañana') +
+      '<p class="lead">Agrega un recordatorio diario a tu calendario: todos los días a las 8:00 am, del 1 al 24 de diciembre, con la liga para entrar.</p>' +
+      '<a class="btn btn-p" href="' + esc(g) + '" target="_blank" rel="noopener">Agregarlo a Google Calendar</a>' +
+      '<button type="button" class="btn btn-s" data-act="ics">Agregarlo al calendario del iPhone u otro</button>' +
+      '<p class="help">En iPhone se descarga un archivo: ábrelo y toca "Agregar todo". Si no pasa nada, abre tu calendario de adviento en Safari (con el botón de tu correo de bienvenida) y vuelve a intentarlo.</p>';
+  }
+  function bajarIcs() {
+    const liga = miLiga();
+    const lineas = [
+      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//marianaipd//Adviento financiero//ES', 'CALSCALE:GREGORIAN',
+      'BEGIN:VEVENT', 'UID:adviento-2026@marianaipd', 'DTSTAMP:20261124T000000Z',
+      'DTSTART:20261201T140000Z', 'DTEND:20261201T141000Z', 'RRULE:FREQ=DAILY;COUNT=24',
+      'SUMMARY:Abre tu casilla de hoy: Adviento financiero',
+      'DESCRIPTION:Tu regalo de hoy ya se puede abrir: ' + liga, 'URL:' + liga,
+      'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Abre tu casilla de hoy', 'TRIGGER:PT0M', 'END:VALARM',
+      'END:VEVENT', 'END:VCALENDAR'
+    ];
+    const url = URL.createObjectURL(new Blob([lineas.join('\r\n')], { type: 'text/calendar;charset=utf-8' }));
+    const a = document.createElement('a');
+    a.href = url; a.download = 'adviento-financiero.ics';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 5000);
+  }
+
+  /* ---------- Acciones ---------- */
+  function toast(m) {
+    const t = $('#toast');
+    t.textContent = m;
+    t.classList.add('is-on');
+    clearTimeout(tt);
+    tt = setTimeout(() => t.classList.remove('is-on'), 3200);
+  }
+  function copiar(texto, btn) {
+    const ok = () => { const o = btn.textContent; btn.textContent = 'Copiado'; setTimeout(() => { btn.textContent = o; }, 1600); };
+    const mal = () => toast('No pude copiarlo. Mantén presionado el texto para copiarlo.');
+    try { navigator.clipboard.writeText(texto).then(ok, mal); } catch (e) { mal(); }
+  }
+
+  let pendiente = null;
+  let abriendo = false;
+  async function abrir(d) {
+    if (abriendo) return;
+    abriendo = true;
+    try {
+      let g = S.regalos[d];
+      if (!g) {
+        toast('Abriendo tu regalo…');
+        await refrescar();
+        g = S.regalos[d];
+        if (!g) {
+          toast(estado(d) === 'locked' ? 'Se abre el ' + largo(d) + '.' : 'No pude abrir tu regalo. Revisa tu internet e inténtalo otra vez.');
+          return;
+        }
+      }
+      const sel = '#grid [data-d="' + d + '"]';
+      const nueva = !S.abiertas.includes(d);
+      const mostrar = () => {
+        if (nueva) {
+          S.abiertas.push(d);
+          if (!S.cola.includes(d)) S.cola.push(d);
+          guardar(); pintar(); vaciarCola();
+        }
+        abrirHoja(hojaRegalo(d, g), g.t || 'Regalo', sel);
+        if (g.esp === 'sobres') pintarSobres();
+      };
+      const el = $(sel);
+      const calma = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (nueva && el && !calma) {
+        el.classList.add('is-opening');
+        await new Promise(r => setTimeout(r, 430));
+      }
+      mostrar();
+    } finally {
+      abriendo = false;
+    }
+  }
+
+  function tocarCasilla(d) {
+    if (idx() >= 26) { toast('El calendario ya cerró.'); return; }
+    if (estado(d) === 'locked') {
+      toast('Se abre el ' + largo(d) + '.');
+      const el = $('#grid [data-d="' + d + '"]');
+      if (el) { el.classList.remove('is-no'); void el.offsetWidth; el.classList.add('is-no'); }
+      return;
+    }
+    if (!LISTA) { toast('Falta conectar el calendario con su hoja.'); return; }
+    if (!S.token) { pendiente = d; abrirHoja(hojaRegistro(true), 'Registro', '#grid [data-d="' + d + '"]'); return; }
+    abrir(d);
+  }
+
+  const ERRORES = {
+    nombre: ['e-nombre', 'Escribe tu nombre.'],
+    correo: ['e-correo', 'Revisa tu correo: le falta algo.'],
+    mx: ['e-mx', 'Elige una opción.'],
+    permiso: ['e-ok', 'Necesito tu permiso para poder avisarte.'],
+    espera: ['e-red', 'Hay mucha gente entrando ahorita. Inténtalo otra vez en un minuto.'],
+    aviso: ['e-red', 'El registro todavía no está abierto. Vuelve en un ratito.']
+  };
+  async function enviarRegistro(form) {
+    const nombre = $('#reg-nombre', form).value.trim();
+    const correo = $('#reg-correo', form).value.trim();
+    const mx = form.querySelector('input[name="mx"]:checked');
+    const ok = $('#reg-ok', form).checked;
+    const fallas = { nombre: nombre.length < 2, correo: !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(correo), mx: !mx, ok: !ok };
+    let primero = null;
+    [['nombre', '#reg-nombre'], ['correo', '#reg-correo'], ['mx', '#reg-mx-si'], ['ok', '#reg-ok']].forEach(p => {
+      $('#e-' + p[0], form).hidden = !fallas[p[0]];
+      const c = $(p[1], form);
+      if (fallas[p[0]]) { c.setAttribute('aria-invalid', 'true'); if (!primero) primero = c; } else c.removeAttribute('aria-invalid');
+    });
+    $('#e-red', form).hidden = true;
+    if (primero) { primero.focus(); return; }
+    if (!LISTA) { $('#e-red', form).textContent = 'Falta conectar el calendario con su hoja.'; $('#e-red', form).hidden = false; return; }
+
+    const btn = form.querySelector('button[type="submit"]');
+    const txt = btn.textContent;
+    btn.disabled = true; btn.textContent = 'Un momento…';
+    try {
+      const r = await llamar('registro', { nombre: nombre, correo: correo, mx: mx.value === 'si', acepta: true, origen: ORIGEN || 'directo', sitio: $('#reg-sitio', form).value });
+      if (!r.ok) {
+        const e = ERRORES[r.error] || ['e-red', 'Algo falló de mi lado. Inténtalo otra vez en un minuto.'];
+        const el = $('#' + e[0], form);
+        el.textContent = e[1]; el.hidden = false;
+        return;
+      }
+      S.token = String(r.token || '');
+      aplicar(r);
+      const d = pendiente; pendiente = null;
+      cerrarHoja();
+      pintar();
+      if (d && estado(d) !== 'locked') abrir(d);
+      else toast('Listo, ' + S.nombre + '. Ya estás dentro.');
+    } catch (e) {
+      const el = $('#e-red', form);
+      if (el) { el.textContent = 'No pude conectar. Revisa tu internet e inténtalo otra vez.'; el.hidden = false; }
+    } finally {
+      btn.disabled = false; btn.textContent = txt;
+    }
+  }
+
+  async function guardarCarta(btn) {
+    const t = $('#carta-txt').value.trim();
+    if (t.replace('Querida yo de diciembre de 2027:', '').trim().length < 10) { toast('Escribe aunque sea un par de líneas.'); $('#carta-txt').focus(); return; }
+    const txt = btn.textContent;
+    btn.disabled = true; btn.textContent = 'Guardando…';
+    let ok = false;
+    try { const r = await llamar('carta', { token: S.token, texto: t }); ok = !!r.ok; } catch (e) { ok = false; }
+    btn.disabled = false; btn.textContent = txt;
+    if (ok) { clearTimeout(tt); $('#toast').classList.remove('is-on'); }
+    $('#carta-ok').innerHTML = ok
+      ? '<div class="plan"><p>Listo. Tu carta te espera el 1 de diciembre de 2027. Si la cambias y la guardas otra vez, se queda la última.</p></div>'
+      : '<p class="err">No pude guardarla. Revisa tu internet e inténtalo otra vez: tu texto sigue aquí.</p>';
+    $('#carta-ok').scrollIntoView({ block: 'nearest' });
+  }
+
+  function moverPrueba(dia) {
+    location.search = '?prueba=' + encodeURIComponent(PRUEBA.clave) + '&dia=' + Math.max(0, Math.min(26, dia));
+  }
+
+  document.addEventListener('click', ev => {
+    if (ev.target === $('#modal')) { pendiente = null; cerrarHoja(); return; }
+    const b = ev.target.closest('[data-act]');
+    if (!b) return;
+    const act = b.dataset.act;
+    if (act === 'door') tocarCasilla(parseInt(b.dataset.d, 10));
+    else if (act === 'cerrar') { pendiente = null; cerrarHoja(); }
+    else if (act === 'registro') { pendiente = null; abrirHoja(hojaRegistro(false), 'Registro', '[data-act="registro"]'); }
+    else if (act === 'interes') {   // el enlace abre solo; aquí nada más se anota en la hoja
+      if (LISTA && S.token) llamar('interes', { token: S.token, tipo: b.dataset.tipo, dia: parseInt(b.dataset.d, 10) }, true).catch(() => {});
+    }
+    else if (act === 'compartir') {
+      if (navigator.share) navigator.share({ text: textoInvitacion() }).catch(() => {});
+      else abrirHoja(hojaCompartir(), 'Regálale el calendario', '[data-act="compartir"]');
+    }
+    else if (act === 'aviso') abrirHoja(hojaAviso(), 'Avísame cada mañana', '[data-act="aviso"]');
+    else if (act === 'ics') bajarIcs();
+    else if (act === 'copiar-invitacion') copiar(textoInvitacion(), b);
+    else if (act === 'copiar-guion') copiar(GUIONES[parseInt(b.dataset.i, 10)].t, b);
+    else if (act === 'so-copiar') { if (SOB.monto > 0) copiar(textoPlan(), b); }
+    else if (act === 'so-nose') {
+      const a = $('#so-ayuda');
+      a.hidden = !a.hidden;
+      b.setAttribute('aria-expanded', String(!a.hidden));
+      if (!a.hidden) $('#so-sueldo').focus();
+    }
+    else if (act === 'so-usar') {
+      const s = parseInt(soloDigitos($('#so-sueldo').value) || '0', 10);
+      if (s > 0) { SOB.monto = Math.round(s / 2); $('#so-monto').value = SOB.monto.toLocaleString('es-MX'); pintarSobres(); }
+    }
+    else if (act === 'sug') {
+      const t = $('#carta-txt');
+      t.value = t.value.replace(/\s*$/, '') + '\n\n' + SUGS[parseInt(b.dataset.i, 10)] + ' ';
+      t.focus();
+    }
+    else if (act === 'carta-guardar') guardarCarta(b);
+    else if (act === 'demo-prev' && PRUEBA) moverPrueba(PRUEBA.dia - 1);
+    else if (act === 'demo-next' && PRUEBA) moverPrueba(PRUEBA.dia + 1);
+  });
+
+  // En el registro, el aviso de error de un campo se quita en cuanto la persona lo corrige.
+  const CAMPO_ERR = { 'reg-nombre': 'e-nombre', 'reg-correo': 'e-correo', 'reg-mx-si': 'e-mx', 'reg-mx-no': 'e-mx', 'reg-ok': 'e-ok' };
+  function limpiarError(t) {
+    const id = CAMPO_ERR[t.id];
+    if (!id) return;
+    const e = document.getElementById(id);
+    if (e) e.hidden = true;
+    t.removeAttribute('aria-invalid');
+    const si = document.getElementById('reg-mx-si');
+    if (id === 'e-mx' && si) si.removeAttribute('aria-invalid');
+  }
+
+  document.addEventListener('input', ev => {
+    const t = ev.target;
+    limpiarError(t);
+    if (t.id === 'so-monto') {
+      const dgt = soloDigitos(t.value);
+      SOB.monto = dgt ? parseInt(dgt, 10) : 0;
+      t.value = dgt ? SOB.monto.toLocaleString('es-MX') : '';
+      pintarSobres();
+    } else if (t.id === 'so-sueldo') {
+      const dgt = soloDigitos(t.value);
+      const s = dgt ? parseInt(dgt, 10) : 0;
+      t.value = dgt ? s.toLocaleString('es-MX') : '';
+      $('#so-est').textContent = s > 0
+        ? 'Tu mínimo aproximado, antes de impuestos: ' + pesos(s / 2) + ' (15 días de salario si trabajaste el año completo; si no, la parte proporcional).'
+        : 'Por ley te tocan al menos 15 días de salario si trabajaste el año completo, y la parte proporcional si no.';
+      $('#so-usar').disabled = !(s > 0);
+    } else if (/^so-r[0-2]$/.test(t.id)) {
+      SOB.p = repartir(SOB.p, parseInt(t.id.slice(4), 10), parseInt(t.value, 10));
+      pintarSobres();
+    }
+  });
+
+  document.addEventListener('change', ev => {
+    limpiarError(ev.target);
+    if (ev.target.id === 'demo-dia' && PRUEBA) moverPrueba(parseInt(ev.target.value, 10) || 0);
+  });
+  document.addEventListener('submit', ev => {
+    if (ev.target.id === 'reg') { ev.preventDefault(); enviarRegistro(ev.target); }
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') { pendiente = null; cerrarHoja(); }
+  });
+  // Al volver a la pestaña (por ejemplo, al día siguiente) se actualiza sola.
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refrescar(); });
+
+  /* ---------- Arranque ---------- */
+  cargar();
+  if (TOKEN_URL.length >= 20 && TOKEN_URL !== S.token) {
+    S.token = TOKEN_URL; S.nombre = ''; S.abiertas = []; S.cola = []; S.regalos = {};
+    guardar();
+  }
+  if (Q.has('c') && window.history && history.replaceState) {
+    Q.delete('c');
+    const resto = Q.toString();
+    history.replaceState(null, '', location.pathname + (resto ? '?' + resto : ''));
+  }
+  pintar();
+  refrescar();
+})();
+</script>
+</body>
+</html>
